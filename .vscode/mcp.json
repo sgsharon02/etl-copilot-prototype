@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "etl-support": {
+      "command": ".venv\\Scripts\\python.exe",
+      "args": ["-m", "mcp_server.server"]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+rules:
+  - name: duplicate_record_failure
+    match:
+      job: customer_load
+      error_pattern: "PRIMARY KEY constraint"
+    classification: DQ_DM
+    cause: duplicate_records
+    sop: duplicate_records

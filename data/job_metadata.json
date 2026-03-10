@@ -1,0 +1,9 @@
+{
+  "jobs": [
+    {
+      "job_name": "customer_load",
+      "system": "SSIS",
+      "owner": "data_platform"
+    }
+  ]
+}
